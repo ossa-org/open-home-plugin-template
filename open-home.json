@@ -1,0 +1,11 @@
+{
+  "protocol": 1,
+  "id": "open-lamps",
+  "name": "Open Lamps",
+  "version": "0.1.0",
+  "openHome": "0.1.0",
+  "description": "Two lamps that exist only here, to start a plugin from",
+  "run": "bin/open-lamps",
+  "view": true,
+  "metrics": ["lamps_on"]
+}

@@ -1,0 +1,9 @@
+/target/
+/package/
+*.openhome
+*.sqlite3
+*.log
+.env
+.DS_Store
+.idea/
+.vscode/

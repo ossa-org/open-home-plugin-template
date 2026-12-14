@@ -1,0 +1,8 @@
+*
+!Cargo.toml
+!Cargo.lock
+!src
+!web
+!open-home.json
+!LICENSE-MIT
+!LICENSE-APACHE

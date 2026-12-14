@@ -1,0 +1,71 @@
+:root {
+  --ink: light-dark(#1d1d1f, #f5f5f7);
+  --paper: light-dark(#ffffff, #1e1e1e);
+  --tile: light-dark(#f2f2f4, #2a2a2c);
+  --signal: light-dark(#b45309, #f5a524);
+  font: 14px/1.4 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 24px;
+}
+
+section {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  width: 200px;
+  padding: 24px;
+  border-radius: 20px;
+  background: var(--tile);
+}
+
+button {
+  width: 72px;
+  height: 72px;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in oklab, var(--ink) 12%, transparent);
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  background: var(--ink);
+}
+
+:is(button, input):disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+h2,
+p {
+  margin: 0;
+  font-size: inherit;
+}
+
+p {
+  opacity: 0.6;
+}
+
+input {
+  width: 100%;
+  accent-color: var(--ink);
+}
+
+[role="alert"] {
+  color: var(--signal);
+}
